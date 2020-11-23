@@ -78,7 +78,7 @@ def write_to_file(results):
 
     sheet_city = work_book.add_worksheet('汇总分组')
     current_row = 2
-    for i in range(0,16):
+    for i in range(0,36):
         if results.__contains__(i):
             datas = results[i]
             for index, data in enumerate(datas):
@@ -93,7 +93,7 @@ def write_to_file(results):
 
 
 def startIt():
-    group_count = 16
+    group_count = 36
     if len(pathFile.get()) <= 0:
         showinfo('提示', '先选择文件')
         return
@@ -102,7 +102,7 @@ def startIt():
         book = xlrd.open_workbook(pathFile.get())
         sh = book.sheet_by_index(0)
         # for v in sh.row_values(startline):
-        startline = 2
+        startline = 1
         i = 0
         for rx in range(startline, sh.nrows):
             row = (sh.row_values(rx))
