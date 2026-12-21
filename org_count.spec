@@ -4,7 +4,7 @@ block_cipher = None
 
 
 a = Analysis(['org_count.py'],
-             pathex=[''],
+             pathex=['.'],
              binaries=[],
              datas=[],
              hiddenimports=[],

@@ -4,7 +4,7 @@ block_cipher = None
 
 
 a = Analysis(['yuanchengjiancenew.py'],
-             pathex=[''],
+             pathex=['.'],
              binaries=[],
              datas=[],
              hiddenimports=[],
